@@ -130,6 +130,7 @@
     <ClCompile Include="client.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="animation.h" />
     <ClInclude Include="atlas.h" />
     <ClInclude Include="camera.h" />
     <ClInclude Include="timer.h" />
